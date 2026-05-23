@@ -74,5 +74,5 @@ This project is for educational purposes and authorized security testing only.
 Misuse of this software can violate laws and result in severe penalties.
 The author assumes no liability for any illegal use.
 
-##License
+## License
 This project is provided as‑is, without any license. Use at your own risk.
